@@ -6,36 +6,149 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Tailwind-CSS</title>
   </head>
-  <body class="bg-[#101044] text-white">
-
-    <header class="max-w-3xl mx-auto px-5 py-3 flex-wrap">
+  <body class="bg-[#101044] text-white pb-[50vh]">
+    <header class="max-w-5xl mx-auto px-5 py-3 flex-wrap">
       <nav>
-        <ul class="uppercase tracking-wider flex gap-x-4 gap-y-1 text-sm justify-center sm:justify-between flex-wrap">
-          <li class="sm:me-auto">
-            <a href="" class="hover:bg-fuchsia-700 transition-colors p-1 rounded-sm">Home</a>
+        <ul
+          class="uppercase tracking-wider flex gap-x-4 gap-y-1 text-sm justify-center sm:justify-between flex-wrap"
+        >
+          <li class="sm:mx-auto">
+            <a
+              href=""
+              class="hover:bg-fuchsia-700 transition-colors p-1 rounded-sm"
+            >
+              Home
+            </a>
           </li>
-          <li class="sm:me-auto">
-            <a href="" class="hover:bg-fuchsia-700 transition-colors p-1 rounded-sm">Start Here</a>
+          <li class="sm:mx-auto">
+            <a
+              href=""
+              class="hover:bg-fuchsia-700 transition-colors p-1 rounded-sm"
+              >Start Here</a
+            >
           </li>
-          <li class="sm:me-auto">
-            <a href="" class="hover:bg-fuchsia-700 transition-colors p-1 rounded-sm">Projects</a>
+          <li class="sm:mx-auto">
+            <a
+              href=""
+              class="hover:bg-fuchsia-700 transition-colors p-1 rounded-sm"
+              >Projects</a
+            >
           </li>
-          <li class="sm:me-auto">
-            <a href="" class="hover:bg-fuchsia-700 transition-colors p-1 rounded-sm">About</a>
+          <li class="sm:mx-auto">
+            <a
+              href=""
+              class="hover:bg-fuchsia-700 transition-colors p-1 rounded-sm"
+              >About</a
+            >
           </li>
         </ul>
       </nav>
     </header>
 
-    <section class="space-y-5 max-w-2xl text-center mx-auto px-5 py-12">
-      <h1 class="text-4xl font-bold">Let's learn Tailwind</h1>
+    <section
+      class="max-w-3xl lg:max-w-5xl text-center mx-auto px-5 py-12 grid gap-5 lg:grid-cols-2 items-center"
+    >
+      <img
+        src="public/image.png"
+        width="2200"
+        height="1331"
+        class="rounded-4xl lg:order-2"
+      />
 
-      <p class="text-[1.2rem]">
-        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nulla rerum provident commodi cum placeat reiciendis quod inventore fugit quis. Quasi praesentium velit reprehenderit magnam aperiam repellat et fuga, suscipit necessitatibus?
-      </p>
+      <div class="space-y-5">
+        <h1 class="text-4xl font-bold">Let's learn Tailwind</h1>
 
-      <a href="" class="bg-fuchsia-700 px-5 py-3 inline-block rounded-full hover:bg-fuchsia-600 transition-colors">Click Here</a>
+        <p class="text-[1.2rem] text-wrap">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nulla rerum
+          provident commodi cum placeat reiciendis quod inventore fugit quis.
+          Quasi praesentium velit reprehenderit magnam aperiam repellat et fuga,
+          suscipit necessitatibus?
+        </p>
+        <a
+          href=""
+          class="bg-fuchsia-700 px-5 py-3 inline-block rounded-full hover:bg-fuchsia-600 transition-colors"
+          >Click Here</a
+        >
+      </div>
     </section>
+
+    <section
+      class="max-w-3xl lg:max-w-5xl mx-auto px-5 py-12 grid gap-5 grid-cols-[repeat(auto-fit,minmax(13.75rem,1fr))]"
+    >
+      <h2 class="text-3xl font-bold text-center col-span-full mb-4">Resources</h2>
+
+      <div
+        class="bg-blue-800 bg-linear-to-bl from-purple-800 to-blue-800 space-y-2 p-3 rounded-md"
+      >
+        <h3 class="text-lg font-bold">What is Tailwind?</h3>
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt ex,
+          quaerat modi tempore illo.
+        </p>
+        <a
+          href=""
+          class="font-bold text-fuchsia-300 hover:text-white transition-colors"
+          >Read More</a
+        >
+      </div>
+      <div
+        class="bg-blue-800 bg-linear-to-bl from-purple-800 to-blue-800 space-y-2 p-3 rounded-md"
+      >
+        <h3 class="text-lg font-bold">What is Tailwind?</h3>
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt ex,
+          quaerat modi tempore illo.
+        </p>
+        <a
+          href=""
+          class="font-bold text-fuchsia-300 hover:text-white transition-colors"
+          >Read More</a
+        >
+      </div>
+      <div
+        class="bg-blue-800 bg-linear-to-bl from-purple-800 to-blue-800 space-y-2 p-3 rounded-md"
+      >
+        <h3 class="text-lg font-bold">What is Tailwind?</h3>
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt ex,
+          quaerat modi tempore illo.
+        </p>
+        <a
+          href=""
+          class="font-bold text-fuchsia-300 hover:text-white transition-colors"
+          >Read More</a
+        >
+      </div>
+      <div
+        class="bg-blue-800 bg-linear-to-bl from-purple-800 to-blue-800 space-y-2 p-3 rounded-md"
+      >
+        <h3 class="text-lg font-bold">What is Tailwind?</h3>
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt ex,
+          quaerat modi tempore illo.
+        </p>
+        <a
+          href=""
+          class="font-bold text-fuchsia-300 hover:text-white transition-colors"
+          >Read More</a
+        >
+      </div>
+      <div
+        class="bg-blue-800 bg-linear-to-bl from-purple-800 to-blue-800 space-y-2 p-3 rounded-md"
+      >
+        <h3 class="text-lg font-bold">What is Tailwind?</h3>
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt ex,
+          quaerat modi tempore illo.
+        </p>
+        <a
+          href=""
+          class="font-bold text-fuchsia-300 hover:text-white transition-colors"
+          >Read More</a
+        >
+      </div>
+    </section>
+
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
