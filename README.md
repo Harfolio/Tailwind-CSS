@@ -1,4 +1,14 @@
-# Starter-Project: Tailwind CSS Setup with Vite
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg"
+       width="220"
+       alt="Tailwind CSS Logo">
+</p>
+
+<h1 align="center">Tailwind CSS + Vite</h1>
+<p align="center">Vanilla TypeScript</p>
+
+
+
 
 ## 1. Create Vite Project
 
@@ -23,7 +33,7 @@ npm install tailwindcss @tailwindcss/vite
 
 ## 3. Configure Vite
 
-Open `vite.config.ts` and add the Tailwind plugin:
+Open `vite.config.ts`:
 
 ```ts
 import { defineConfig } from 'vite'
@@ -38,9 +48,7 @@ export default defineConfig({
 
 ## 4. Configure CSS
 
-Open `src/style.css`.
-
-Remove the existing CSS and add:
+Open `src/style.css`, remove the existing CSS and add:
 
 ```css
 @import "tailwindcss";
@@ -66,6 +74,5 @@ npm run dev
 
 ## 7. Install VS Code Extension
 
-Install:
-- [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
+[Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
 
