@@ -4,10 +4,38 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>tailwind-css</title>
+    <title>Tailwind-CSS</title>
   </head>
-  <body>
-    <div id="app"></div>
+  <body class="bg-[#101044] text-white">
+
+    <header class="max-w-3xl mx-auto px-5 py-3 flex-wrap">
+      <nav>
+        <ul class="uppercase tracking-wider flex gap-x-4 gap-y-1 text-sm justify-center sm:justify-between flex-wrap">
+          <li class="sm:me-auto">
+            <a href="" class="hover:bg-fuchsia-700 transition-colors p-1 rounded-sm">Home</a>
+          </li>
+          <li class="sm:me-auto">
+            <a href="" class="hover:bg-fuchsia-700 transition-colors p-1 rounded-sm">Start Here</a>
+          </li>
+          <li class="sm:me-auto">
+            <a href="" class="hover:bg-fuchsia-700 transition-colors p-1 rounded-sm">Projects</a>
+          </li>
+          <li class="sm:me-auto">
+            <a href="" class="hover:bg-fuchsia-700 transition-colors p-1 rounded-sm">About</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="space-y-5 max-w-2xl text-center mx-auto px-5 py-12">
+      <h1 class="text-4xl font-bold">Let's learn Tailwind</h1>
+
+      <p class="text-[1.2rem]">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nulla rerum provident commodi cum placeat reiciendis quod inventore fugit quis. Quasi praesentium velit reprehenderit magnam aperiam repellat et fuga, suscipit necessitatibus?
+      </p>
+
+      <a href="" class="bg-fuchsia-700 px-5 py-3 inline-block rounded-full hover:bg-fuchsia-600 transition-colors">Click Here</a>
+    </section>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
