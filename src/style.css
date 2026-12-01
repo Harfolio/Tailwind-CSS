@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+@theme {
+  --color-dark-blue: oklch(21.613% 0.09471 275.052);
+  --font-arial: Arial, sans-serif;
+}
+
+@utility grid-cols-autofit {
+  repeat(auto-fit,minmax(13.75rem,1fr));
+}
